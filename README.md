@@ -402,6 +402,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[aymericzip/intlayer](https://github.com/aymericzip/intlayer)** - A MCP Server that enhance your IDE with AI-powered assistance for Intlayer i18n / CMS tool: smart CLI access, versioned docs.
 - **[IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)** - MCP Server for automated reverse engineering with IDA Pro.
 - **[Israel Statistics MCP](https://github.com/reuvenaor/israel-statistics-mcp)** MCP server that provides programmatic access to the Israeli Central Bureau of Statistics (CBS) price indices and economic data.
+- **[Ikis.bot](https://github.com/094ikis09/ikis-bot-releases)** - Free local Windows x64 Twitch & OBS Studio automation app bundled with a native Rust stdio MCP server (`ikis-mcp.exe`, 51 tools) for rules, dry runs, Channel Point rewards, OBS scenes, and WebView2-verified HTML overlays. ([Docs](https://ikis.top/en/mcp-ai-agent))
 - **[Jean Memory](https://github.com/jonathan-politzki/your-memory)** - Premium memory consistent across all AI applications.
 - **[Jina Reader](https://github.com/wong2/mcp-jina-reader)** - Fetch the content of a remote URL as Markdown with Jina Reader.
 - **[Jira Context MCP](https://github.com/rahulthedevil/Jira-Context-MCP)** - MCP server to provide Jira Tickets information to AI coding agents like Cursor.
